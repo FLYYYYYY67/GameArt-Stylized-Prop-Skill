@@ -1,0 +1,4 @@
+interface:
+  display_name: "风格化道具重拓扑"
+  short_description: "按剪影分配面数，检查薄片、结构连接和高低模贴合"
+  default_prompt: "使用 $stylized-prop-retopo 检查当前道具的高低模与面数分配，找出最值得修的部位和验证方法。"
